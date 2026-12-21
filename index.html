@@ -2,6 +2,8 @@
 <html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>BEST GAMES SPACE — Free original games for phone and web</title>
   <meta name="description" content="BEST GAMES SPACE makes free, original casual games you can play on Android, iPhone and in your browser.">
@@ -25,7 +27,7 @@
   <div class="wrap header-row">
     <a class="brand" href="/" aria-current="page"><svg class="logo" viewBox="0 0 100 100" width="32" height="32" aria-hidden="true" focusable="false"><rect x="14" y="14" width="34" height="34" rx="9" fill="#ff4d6d"/><rect x="52" y="14" width="34" height="34" rx="9" fill="#ffd166"/><rect x="14" y="52" width="34" height="34" rx="9" fill="#06d6a0"/><rect x="52" y="52" width="34" height="34" rx="9" fill="#4361ee"/></svg><span>BEST GAMES SPACE</span></a>
     <nav class="main-nav" aria-label="BEST GAMES SPACE">
-      <a href="/#games">Games</a>
+      <a href="/#games">Library</a>
       <a href="/privacy/">Privacy</a>
     </nav>
   </div>
@@ -36,36 +38,41 @@
   <h1>BEST GAMES SPACE</h1>
   <p class="tagline">Small games. Big fun. Everywhere.</p>
   <p class="intro">We are an independent studio making original casual games: quick to learn, hard to put down. Play for free on Android, iPhone and in your browser.</p>
-  <a class="btn" href="#games">See our games</a>
+  <a class="btn" href="#games">Open the library</a>
 </section>
 <section class="section wrap" id="games" aria-labelledby="games-title">
-  <h2 id="games-title">Our games</h2>
+  <h2 id="games-title">Game library</h2>
   <ul class="games">
       <li class="game-card" id="game-stack-tower-rush">
-        <svg class="game-icon" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false">
+        <div class="game-head">
+          <svg class="game-icon" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false">
 <rect width="64" height="64" rx="14" fill="#2b2d5c"/>
 <rect x="14" y="44" width="36" height="9" rx="2.5" fill="#ff4d6d"/>
 <rect x="17" y="33" width="32" height="9" rx="2.5" fill="#ffd166"/>
 <rect x="15" y="22" width="30" height="9" rx="2.5" fill="#06d6a0"/>
 <rect x="21" y="9" width="26" height="9" rx="2.5" fill="#4cc9f0" opacity="0.9"/></svg>
-        <div class="game-body">
-          <h3>Stack Tower Rush</h3>
-          <p>Drop each block at the perfect moment and build the tallest tower you can.</p>
-          <div class="game-actions"><a class="btn" href="/stack-tower-rush/">Play in browser</a></div>
+          <div class="game-body">
+            <h3>Stack Tower Rush</h3>
+            <p>Drop each block at the perfect moment and build the tallest tower you can.</p>
+          </div>
         </div>
+        <div class="game-actions"><a class="btn" href="/stack-tower-rush/">Play in browser</a><a class="btn btn-ghost" href="/stack-tower-rush/?install">Install</a><a class="btn btn-ghost" href="https://github.com/BobGick453/bobgick453.github.io/releases/latest/download/stack-tower-rush.apk" rel="noopener" download>Android APK</a></div>
       </li>
       <li class="game-card" id="game-sort-puzzle-lab">
-        <svg class="game-icon" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false">
+        <div class="game-head">
+          <svg class="game-icon" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false">
 <rect width="64" height="64" rx="14" fill="#2b2d5c"/>
 <rect x="15" y="42" width="6" height="9" fill="#ff4d6d"/><rect x="15" y="33" width="6" height="9" fill="#ffd166"/><rect x="15" y="24" width="6" height="9" fill="#ff4d6d"/><rect x="13" y="12" width="10" height="41" rx="5" fill="none" stroke="#fff" stroke-width="2"/><rect x="29" y="42" width="6" height="9" fill="#4361ee"/><rect x="29" y="33" width="6" height="9" fill="#06d6a0"/><rect x="29" y="24" width="6" height="9" fill="#ffd166"/><rect x="27" y="12" width="10" height="41" rx="5" fill="none" stroke="#fff" stroke-width="2"/><rect x="43" y="42" width="6" height="9" fill="#06d6a0"/><rect x="43" y="33" width="6" height="9" fill="#4361ee"/><rect x="43" y="24" width="6" height="9" fill="#4361ee"/><rect x="41" y="12" width="10" height="41" rx="5" fill="none" stroke="#fff" stroke-width="2"/></svg>
-        <div class="game-body">
-          <h3>Sort Puzzle Lab</h3>
-          <p>Pour potions from flask to flask until each one holds a single color. Hundreds of levels.</p>
-          <div class="game-actions"><a class="btn" href="/sort-puzzle-lab/">Play in browser</a></div>
+          <div class="game-body">
+            <h3>Sort Puzzle Lab</h3>
+            <p>Pour potions from flask to flask until each one holds a single color. Hundreds of levels.</p>
+          </div>
         </div>
+        <div class="game-actions"><a class="btn" href="/sort-puzzle-lab/">Play in browser</a><a class="btn btn-ghost" href="/sort-puzzle-lab/?install">Install</a><a class="btn btn-ghost" href="https://github.com/BobGick453/bobgick453.github.io/releases/latest/download/sort-puzzle-lab.apk" rel="noopener" download>Android APK</a></div>
       </li>
       <li class="game-card" id="game-idle-taxi-empire">
-        <svg class="game-icon" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false">
+        <div class="game-head">
+          <svg class="game-icon" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false">
 <rect width="64" height="64" rx="14" fill="#2b2d5c"/>
 <path d="M18 28 L23 18 H41 L46 28 Z" fill="#ffd166"/>
 <rect x="11" y="27" width="42" height="14" rx="5" fill="#ffd166"/>
@@ -74,28 +81,32 @@
 <circle cx="21" cy="42" r="5.5" fill="#12132a"/><circle cx="43" cy="42" r="5.5" fill="#12132a"/>
 <circle cx="21" cy="42" r="2.2" fill="#aaa"/><circle cx="43" cy="42" r="2.2" fill="#aaa"/>
 <rect x="11" y="49" width="42" height="3" rx="1.5" fill="#06d6a0" opacity="0.6"/></svg>
-        <div class="game-body">
-          <h3>Idle Taxi Empire</h3>
-          <p>Start with one taxi and grow a city-wide fleet, even while you are away.</p>
-          <div class="game-actions"><a class="btn" href="/idle-taxi-empire/">Play in browser</a></div>
+          <div class="game-body">
+            <h3>Idle Taxi Empire</h3>
+            <p>Start with one taxi and grow a city-wide fleet, even while you are away.</p>
+          </div>
         </div>
+        <div class="game-actions"><a class="btn" href="/idle-taxi-empire/">Play in browser</a><a class="btn btn-ghost" href="/idle-taxi-empire/?install">Install</a><a class="btn btn-ghost" href="https://github.com/BobGick453/bobgick453.github.io/releases/latest/download/idle-taxi-empire.apk" rel="noopener" download>Android APK</a></div>
       </li>
       <li class="game-card" id="game-drift-highway">
-        <svg class="game-icon" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false">
+        <div class="game-head">
+          <svg class="game-icon" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false">
 <rect width="64" height="64" rx="14" fill="#2b2d5c"/>
 <path d="M27 10 H37 L56 56 H8 Z" fill="#3a3d78"/>
 <path d="M31.2 14 H32.8 L33.4 22 H30.6 Z M30.3 27 H33.7 L34.5 37 H29.5 Z M29.2 42 H34.8 L35.9 54 H28.1 Z" fill="#ffd166"/>
 <path d="M14 38 L24 33 L30 37 L22 44 Z" fill="#ff4d6d"/>
 <path d="M17 37 L23 34.5 L26 36.5 L21 40 Z" fill="#4cc9f0"/>
 <path d="M8 45 Q14 40 13 47" stroke="#fff" stroke-width="2" fill="none" opacity="0.7"/></svg>
-        <div class="game-body">
-          <h3>Drift Highway</h3>
-          <p>Drift down an endless low-poly highway, dodge the traffic and chase your best score.</p>
-          <div class="game-actions"><a class="btn" href="/drift-highway/">Play in browser</a></div>
+          <div class="game-body">
+            <h3>Drift Highway</h3>
+            <p>Drift down an endless low-poly highway, dodge the traffic and chase your best score.</p>
+          </div>
         </div>
+        <div class="game-actions"><a class="btn" href="/drift-highway/">Play in browser</a><a class="btn btn-ghost" href="/drift-highway/?install">Install</a><a class="btn btn-ghost" href="https://github.com/BobGick453/bobgick453.github.io/releases/latest/download/drift-highway.apk" rel="noopener" download>Android APK</a></div>
       </li>
       <li class="game-card" id="game-pocket-city-rush">
-        <svg class="game-icon" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false">
+        <div class="game-head">
+          <svg class="game-icon" viewBox="0 0 64 64" width="72" height="72" aria-hidden="true" focusable="false">
 <rect width="64" height="64" rx="14" fill="#2b2d5c"/>
 <path d="M32 18 L56 32 L32 46 L8 32 Z" fill="#9fd67f"/>
 <path d="M8 32 L32 46 V50 L8 36 Z" fill="#d9b97a"/><path d="M56 32 L32 46 V50 L56 36 Z" fill="#f3dba2"/>
@@ -105,13 +116,36 @@
 <path d="M35 33 L43 37.5 V42 L35 37.5 Z" fill="#d9672a"/><path d="M43 37.5 L47 35.3 V39.8 L43 42 Z" fill="#ff8a3d"/>
 <path d="M35 33 L39 30.8 L47 35.3 L43 37.5 Z" fill="#ffb27a"/>
 <path d="M44 22 C44 17 50 17 50 22 C50 25 47 28 47 28 C47 28 44 25 44 22 Z" fill="#4ade80" stroke="#fff" stroke-width="1.2"/></svg>
-        <div class="game-body">
-          <h3>Pocket City Rush</h3>
-          <p>Drive a little delivery van around a toy island city: quick deliveries, sprints and star hunts.</p>
-          <div class="game-actions"><a class="btn" href="/pocket-city-rush/">Play in browser</a></div>
+          <div class="game-body">
+            <h3>Pocket City Rush</h3>
+            <p>Drive a little delivery van around a toy island city: quick deliveries, sprints and star hunts.</p>
+          </div>
         </div>
+        <div class="game-actions"><a class="btn" href="/pocket-city-rush/">Play in browser</a><a class="btn btn-ghost" href="/pocket-city-rush/?install">Install</a><a class="btn btn-ghost" href="https://github.com/BobGick453/bobgick453.github.io/releases/latest/download/pocket-city-rush.apk" rel="noopener" download>Android APK</a></div>
       </li>
   </ul>
+</section>
+<section class="section wrap" id="install" aria-labelledby="install-title">
+  <h2 id="install-title">How to install a game</h2>
+  <div class="how">
+    <div class="how-card">
+      <h3>“Install” button: phone, tablet or computer</h3>
+      <ol>
+      <li>Tap <strong>Install</strong> under the game.</li>
+      <li>Confirm in the window that opens. On iPhone: tap Share, then “Add to Home Screen”.</li>
+      <li>The game is now on your home screen and plays even offline.</li>
+      </ol>
+    </div>
+    <div class="how-card">
+      <h3>“Android APK” button</h3>
+      <ol>
+      <li>Tap <strong>Android APK</strong> under the game: the file downloads.</li>
+      <li>Open the file. If Android asks, allow installing apps from your browser (only for this install).</li>
+      <li>To update, download the APK again from this page: your progress is kept.</li>
+      </ol>
+    </div>
+  </div>
+  <p class="safety">Only download our games from this page or from the official stores. Each APK is signed by the studio, and its SHA-256 fingerprint is listed on <a href="https://github.com/BobGick453/bobgick453.github.io/releases/latest" rel="noopener">the download page</a>.</p>
 </section>
 <section class="section wrap" aria-labelledby="promise-title">
   <h2 id="promise-title">Our promise</h2>
