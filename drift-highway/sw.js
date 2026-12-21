@@ -1,8 +1,8 @@
 // Généré à la compilation par @studio/core/vite : ne pas modifier.
 'use strict';
-const CACHE = "studio-drift-highway-a7443aa1388f2464";
+const CACHE = "studio-drift-highway-a531917b2f1d50ab";
 const PREFIX = "studio-drift-highway-";
-const FILES = ["./","./assets/de-DN39Z3D4.js","./assets/en-DP5ecYzm.js","./assets/es-BeqUqqpB.js","./assets/esm-NCNMpD2T.js","./assets/fr-DgKk8VBV.js","./assets/index-BxSy8o4c.js","./assets/index-FR1N_qFW.css","./assets/index.esm-DL413Abi.js","./assets/index.esm-DgRBkynr.js","./assets/pt-BR-BURzXux7.js","./assets/three-_2jPjRUE.js","./assets/web-C1jPIdKy.js","./assets/web-C_vSYZR4.js","./assets/web-Cs8MpINj.js","./assets/web-CukW6vIt.js","./assets/web-j3uzK4cm.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
+const FILES = ["./","./assets/de-DN39Z3D4.js","./assets/en-DP5ecYzm.js","./assets/es-BeqUqqpB.js","./assets/esm-DzEHqXmB.js","./assets/fr-DgKk8VBV.js","./assets/index-DpQwyhPn.js","./assets/index-FR1N_qFW.css","./assets/index.esm-DL413Abi.js","./assets/index.esm-DgRBkynr.js","./assets/pt-BR-BURzXux7.js","./assets/three-_2jPjRUE.js","./assets/web-C6-ZKSqJ.js","./assets/web-CZWT_Ujz.js","./assets/web-CjRZz2DL.js","./assets/web-D5qvUg8t.js","./assets/web-DQT-P3Xq.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

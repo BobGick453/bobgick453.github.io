@@ -1,8 +1,8 @@
 // Généré à la compilation par @studio/core/vite : ne pas modifier.
 'use strict';
-const CACHE = "studio-pocket-city-rush-af1daaabeb25ddae";
+const CACHE = "studio-pocket-city-rush-502abbcdfd4c5b88";
 const PREFIX = "studio-pocket-city-rush-";
-const FILES = ["./","./assets/de-BI_0JJfI.js","./assets/en-BXz1-EoU.js","./assets/es-BHJ4Fmhs.js","./assets/esm-C1xb__pI.js","./assets/fr-BSV8OxzQ.js","./assets/index-C1CyCtLQ.js","./assets/index-C5drws4E.css","./assets/index.esm-DL413Abi.js","./assets/index.esm-DgRBkynr.js","./assets/pt-BR-AJgMltmn.js","./assets/three-ClsIsCcQ.js","./assets/web-BEGo1boI.js","./assets/web-BodPEhY2.js","./assets/web-C9mO-rpn.js","./assets/web-CpJ0-lVM.js","./assets/web-sHwF9fB7.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
+const FILES = ["./","./assets/de-BI_0JJfI.js","./assets/en-BXz1-EoU.js","./assets/es-BHJ4Fmhs.js","./assets/esm-CPoU7Uu4.js","./assets/fr-BSV8OxzQ.js","./assets/index-BJTK6px7.js","./assets/index-C5drws4E.css","./assets/index.esm-DL413Abi.js","./assets/index.esm-DgRBkynr.js","./assets/pt-BR-AJgMltmn.js","./assets/three-ClsIsCcQ.js","./assets/web-4luV9buX.js","./assets/web-C92MaScR.js","./assets/web-D-Tgcvxi.js","./assets/web-DU9-_SAp.js","./assets/web-D_o3vzon.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
