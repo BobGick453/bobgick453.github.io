@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bobgick453.github.io/sitemap.xml
+Sitemap: https://best-games-space.netlify.app/sitemap.xml
