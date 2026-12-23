@@ -258,6 +258,19 @@ h3 {
   background: var(--surface);
 }
 
+/* Image du jeu en 3D : bande 16:9 prise au milieu de la capture 4:3. */
+.game-cover {
+  display: block;
+  width: calc(100% + 32px);
+  max-width: none;
+  height: auto;
+  margin: -16px -16px 0;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius) var(--radius) 0 0;
+  background: var(--border);
+}
+
 .game-head {
   display: flex;
   gap: 14px;
