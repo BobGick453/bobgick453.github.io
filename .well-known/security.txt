@@ -1,4 +1,4 @@
 Contact: mailto:studio.bestgames24@gmail.com
-Expires: 2027-12-22T00:00:00.000Z
+Expires: 2027-12-23T00:00:00.000Z
 Preferred-Languages: en, fr
 Canonical: https://best-games-space.netlify.app/.well-known/security.txt
